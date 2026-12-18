@@ -101,17 +101,6 @@ const pageDescription = post.description;
     <div class="prose prose-lg dark:prose-invert max-w-none mx-auto">
       <slot />
 
-      <div class="flex justify-end">
-        <a
-          href={editUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          class={buttonVariants({ variant: 'ghost' }) + ' hover:underline'}
-        >
-          <Pencil className="mr-2 size-4" />
-          {t('editOnGithub')}
-        </a>
-      </div>
     </div>
 
     <!-- Apoyo: Ko-fi + canal de YouTube -->
@@ -141,6 +130,18 @@ const pageDescription = post.description;
         </a>
       </div>
     </section>
+
+    <p class="mt-6 text-center text-sm text-muted-foreground">
+      <a
+        href={editUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-1.5 hover:text-primary hover:underline"
+      >
+        <Pencil className="size-3.5" />
+        {t('editOnGithub')}
+      </a>
+    </p>
 
     <!-- Related Posts Section -->
     {

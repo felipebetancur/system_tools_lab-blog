@@ -116,7 +116,7 @@ export const ui = {
         'System Tools Lab es un proyecto independiente y todo el contenido es gratuito. Si te ayudó, puedes apoyarlo con un café o seguir el canal donde publico los videos.',
       supportButton: '☕ Apóyame en Ko-fi',
       youtubeButton: 'YouTube @System Tools Lab',
-      editOnGithub: 'Editar en GitHub',
+      editOnGithub: '¿Viste un error? Propón una corrección en GitHub',
       byAuthor: 'Por Felipe Betancur',
       },
     toc: {
@@ -286,7 +286,7 @@ export const ui = {
         'System Tools Lab is an independent project and all content is free. If it helped you, you can support it with a coffee or follow the channel where I publish the videos.',
       supportButton: '☕ Support me on Ko-fi',
       youtubeButton: 'YouTube @System Tools Lab',
-      editOnGithub: 'Edit on GitHub',
+      editOnGithub: 'Spotted an error? Suggest a fix on GitHub',
       byAuthor: 'By Felipe Betancur',
     },
     toc: {
