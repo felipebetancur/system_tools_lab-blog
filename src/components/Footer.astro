@@ -14,7 +14,7 @@ const t = useTranslations(currentLocale, 'footer');
     {t('followMe')}:
     <br />
     <a
-      href="https://linkedin.com/in/felipe-betancur"
+      href="https://www.linkedin.com/in/oscar-felipe-betancur-lopera/"
       target="_blank"
       rel="noopener noreferrer"
       class="text-primary hover:underline mx-1"
@@ -35,18 +35,34 @@ const t = useTranslations(currentLocale, 'footer');
       class="text-primary hover:underline mx-1"
       >Pinterest</a
     >
-    | <a    
+    | <a
       href="https://www.instagram.com/felipebetancur.lo/"
       target="_blank"
       rel="noopener noreferrer"
       class="text-primary hover:underline mx-1"
       >Instagram</a
     >
+    |
+    <a
+      href="https://www.youtube.com/@SystemToolsLab"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="text-primary hover:underline mx-1"
+      >{t('youtube')}</a
+    >
     <br />
+    <a
+      href="https://ko-fi.com/felipebetancur"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="mt-4 inline-block rounded-full bg-primary px-4 py-2 font-medium text-primary-foreground no-underline transition-opacity hover:opacity-90"
+      >{t('kofi')}</a
+    >
+    <p class="mt-4">© {new Date().getFullYear()} Felipe Betancur Lopera</p>
     <div class="small mt-5">
       <p>{t('license')}</p>
       <a
-        href="http://creativecommons.org/licenses/by-sa/4.0/?ref=chooser-v1"
+        href="https://creativecommons.org/licenses/by-sa/4.0/"
         target="_blank"
         rel="license noopener noreferrer"
         class="mt-2 inline-block text-decoration-none"

@@ -59,19 +59,21 @@ export const ui = {
     footer: {
       followMe: 'Sígueme en redes sociales',
       license: 'Este blog está bajo la licencia.',
+      kofi: '☕ Apóyame en Ko-fi',
+      youtube: 'YouTube',
     },
     homePage: {
       pageTitle: 'Inicio |  SystemToolsLab - Tutoriales y revisión de herramientas y programas open source',
       pageDescription:
         "Bienvenido a SystemToolsLab, un espacio bilingüe dedicado a tutoriales y artículos sobre eBPF, sistemas embebidos, herramientas de Linux y software open source. Aprende y domina las tecnologías que impulsan el desarrollo y la optimización del sistema.",
-      heroGreeting: "Explora herramientas OpenSource",
+      heroGreeting: "Explora herramientas open source",
       heroSubtitlePart1: 'Código abierto para retos profesionales.',
-      heroIntroduction: "En SystemToolsLab encontrarás artículos y tutoriales sobre tecnologías como eBPF, perf, QEMU, KVM, KiCAD, FreeCAD, entre otras potentes herramientas y programas principalmente de código abierto. Contenido disponible en español e inglés para una audiencia global que busca aprender y compartir conocimiento en tecnologías abiertas.",
+      heroIntroduction: "En SystemToolsLab encontrarás artículos y tutoriales sobre tecnologías como eBPF, perf, QEMU, KVM, KiCad, FreeCAD, entre otras potentes herramientas y programas principalmente de código abierto. Contenido disponible en español e inglés para una audiencia global que busca aprender y compartir conocimiento en tecnologías abiertas.",
       heroViewWorkButton: 'Artículos',
       heroContactButton: 'Sobre el autor',
       heroImageAlt:
         'Ilustración de una caja de herramientas abierta de la que salen diversos íconos representando herramientas de desarrollo de software y hardware',
-      featuredBlogTitle: 'Últimos 3 artículos',
+      featuredBlogTitle: 'Últimos artículos',
       featuredProjectsDescription:
         "Aquí encontrarás los artículos más recientes. ¡Explóralos!",
       projectCardTitle: 'Ver proyecto',
@@ -109,6 +111,12 @@ export const ui = {
       readingTimeSuffix: 'min de lectura',
       relatedPostsTitle: 'Te recomiendo también:',
       readMore: 'Leer más',
+      supportTitle: '¿Te sirvió este tutorial?',
+      supportText:
+        'System Tools Lab es un proyecto independiente y todo el contenido es gratuito. Si te ayudó, puedes apoyarlo con un café o seguir el canal donde publico los videos.',
+      supportButton: '☕ Apóyame en Ko-fi',
+      youtubeButton: 'YouTube @SystemToolsLab',
+      editOnGithub: 'Editar en GitHub',
       },
     toc: {
       title: "Tabla de Contenido",
@@ -221,19 +229,21 @@ export const ui = {
     footer: {
       followMe: 'Follow me on social media',
       license: 'This blog is under the license.',
+      kofi: '☕ Support me on Ko-fi',
+      youtube: 'YouTube',
     },
     homePage: {
       pageTitle: 'Home |  SystemToolsLab - Tutorials and Reviews of Open Source Tools and Software',
       pageDescription:
         'Welcome to SystemToolsLab, a bilingual space dedicated to tutorials and articles on eBPF, embedded systems, Linux tools, and open source software. Learn and master the technologies that drive system development and optimization.',
-      heroGreeting: "Explore OpenSource Tools",
+      heroGreeting: "Explore open source tools",
       heroSubtitlePart1: 'Open source for professional challenges.',
-      heroIntroduction: "At SystemToolsLab you'll find articles and tutorials on technologies like eBPF, perf, QEMU, KVM, KiCAD, FreeCAD, among other powerful tools and software primarily open source. Content available in Spanish and English for a global audience looking to learn and share knowledge on open technologies.",
+      heroIntroduction: "At SystemToolsLab you'll find articles and tutorials on technologies like eBPF, perf, QEMU, KVM, KiCad, FreeCAD, among other powerful tools and software primarily open source. Content available in Spanish and English for a global audience looking to learn and share knowledge on open technologies.",
       heroViewWorkButton: 'Articles',
       heroContactButton: 'About the Author',
       heroImageAlt:
         'Illustration of an open toolbox with various icons representing software and hardware development tools coming out of it',
-      featuredBlogTitle: '3 latest articles',
+      featuredBlogTitle: 'Latest articles',
       featuredProjectsDescription:
         "Here you will find the most recent articles. Explore them!",
       projectCardViewProject: 'View Project',
@@ -270,12 +280,18 @@ export const ui = {
       readingTimeSuffix: 'min read',
       relatedPostsTitle: 'Continue Reading',
       readMore: 'Read more',
+      supportTitle: 'Was this tutorial useful?',
+      supportText:
+        'System Tools Lab is an independent project and all content is free. If it helped you, you can support it with a coffee or follow the channel where I publish the videos.',
+      supportButton: '☕ Support me on Ko-fi',
+      youtubeButton: 'YouTube @SystemToolsLab',
+      editOnGithub: 'Edit on GitHub',
     },
     toc: {
       title: 'Table of Contents',
     },
     contactPage: {
-      pageTitle: '¡Hello! I am Oscar Felipe Betancur Lopera',
+      pageTitle: 'Hello! I am Oscar Felipe Betancur Lopera',
       pageDescription:
         "Electronic Engineer. I enjoy exploring new technologies and sharing my knowledge with the community.",
       title: 'Contact Me',
@@ -309,7 +325,7 @@ export const ui = {
         'Discover practical tips and examples on using open technologies.',
       title: 'Latest Tips',
       description:
-        'Browse a collection of quick tips and advice on Web Development and Cloud Computing.',
+        'Discover practical tips and examples on using open technologies.',
       noTips: 'No tips to display at the moment.',
       readTip: 'Read tip',
       backToList: 'Back to list',

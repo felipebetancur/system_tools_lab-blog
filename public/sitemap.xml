@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Sitemap manual (v1). Al publicar un artículo nuevo, agrega su URL en ES y EN
+  con la fecha de publicación en <lastmod>. La sección /tips (Ejemplos) queda
+  fuera hasta que tenga contenido real.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://system-tools-lab-blog.vercel.app/</loc>
+  </url>
+  <url>
+    <loc>https://system-tools-lab-blog.vercel.app/blog/</loc>
+  </url>
+  <url>
+    <loc>https://system-tools-lab-blog.vercel.app/contact/</loc>
+  </url>
+  <url>
+    <loc>https://system-tools-lab-blog.vercel.app/blog/ebpf_conceptos_c_libbpf_bpftool/</loc>
+    <lastmod>2025-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://system-tools-lab-blog.vercel.app/blog/aprendiendo_ebpf/</loc>
+    <lastmod>2025-11-13</lastmod>
+  </url>
+  <url>
+    <loc>https://system-tools-lab-blog.vercel.app/en/</loc>
+  </url>
+  <url>
+    <loc>https://system-tools-lab-blog.vercel.app/en/blog/</loc>
+  </url>
+  <url>
+    <loc>https://system-tools-lab-blog.vercel.app/en/contact/</loc>
+  </url>
+  <url>
+    <loc>https://system-tools-lab-blog.vercel.app/en/blog/ebpf_conceptos_c_libbpf_bpftool/</loc>
+    <lastmod>2025-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://system-tools-lab-blog.vercel.app/en/blog/aprendiendo_ebpf/</loc>
+    <lastmod>2025-11-13</lastmod>
+  </url>
+</urlset>

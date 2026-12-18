@@ -22,9 +22,9 @@ type Props = {
 const { post, lang, relatedPosts, filePath } = Astro.props;
 
 // Construct the GitHub edit URL
-const GITHUB_USER = 'YOUR_GITHUB_USERNAME';
-const GITHUB_REPO = 'YOUR_GITHUB_REPO';
-const GITHUB_BRANCH = 'YOUR_GITHUB_BRANCH';
+const GITHUB_USER = 'felipebetancur';
+const GITHUB_REPO = 'system_tools_lab-blog';
+const GITHUB_BRANCH = 'main';
 const editUrl = `https://github.com/${GITHUB_USER}/${GITHUB_REPO}/edit/${GITHUB_BRANCH}/${filePath}`;
 
 const pubDate = new Date(post.pubDate);
@@ -106,9 +106,39 @@ const pageDescription = post.description;
           rel="noopener noreferrer"
           class={buttonVariants({ variant: 'ghost' }) + ' hover:underline'}
         >
+          <Pencil className="mr-2 size-4" />
+          {t('editOnGithub')}
         </a>
       </div>
     </div>
+
+    <!-- Apoyo: Ko-fi + canal de YouTube -->
+    <section
+      class="mt-12 rounded-xl border border-border bg-card p-6 text-center"
+    >
+      <h2 class="text-xl font-semibold">{t('supportTitle')}</h2>
+      <p class="mx-auto mt-2 max-w-xl text-sm text-muted-foreground">
+        {t('supportText')}
+      </p>
+      <div class="mt-4 flex flex-wrap items-center justify-center gap-3">
+        <a
+          href="https://ko-fi.com/felipebetancur"
+          target="_blank"
+          rel="noopener noreferrer"
+          class={buttonVariants({ variant: 'default' }) + ' no-underline'}
+        >
+          {t('supportButton')}
+        </a>
+        <a
+          href="https://www.youtube.com/@SystemToolsLab"
+          target="_blank"
+          rel="noopener noreferrer"
+          class={buttonVariants({ variant: 'outline' }) + ' no-underline'}
+        >
+          {t('youtubeButton')}
+        </a>
+      </div>
+    </section>
 
     <!-- Related Posts Section -->
     {

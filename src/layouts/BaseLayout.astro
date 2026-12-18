@@ -4,7 +4,7 @@ import { defaultLanguage, useTranslations, type LanguageCode } from '@/i18n/ui';
 import Footer from '@/components/Footer.astro';
 import Header from '@/components/Header.astro';
 import BottomAppBar from '@/components/BottomAppBar.astro';
-import { Home, Briefcase, FileText, Lightbulb, MessageSquare } from 'lucide-react';
+import { Home, FileText, MessageSquare } from 'lucide-react';
 import { ClientRouter } from 'astro:transitions';
 
 import {
@@ -35,12 +35,18 @@ const tNav = useTranslations(lang, 'nav');
 const navItems: Array<NavItem> = [
   { href: '/', label: tNav('home'), icon: Home },
   { href: '/blog', label: tNav('blog'), icon: FileText },
-  { href: '/tips', label: tNav('tips'), icon: Lightbulb },
+  // «Ejemplos» (/tips) queda fuera del menú hasta publicar contenido real.
+  // Para reactivarlo: importa Lightbulb de lucide-react y descomenta la línea siguiente.
+  // { href: '/tips', label: tNav('tips'), icon: Lightbulb },
   { href: '/contact', label: tNav('contact'), icon: MessageSquare },
 ];
 
 const languagesForSelector: Array<LanguageSelectorItem> =
   prepareLanguagesForSelector(currentPathname, lang);
+
+const canonicalUrl = new URL(currentPathname, Astro.site);
+const metaDescription = pageDescription || tSite('description');
+const metaTitle = pageTitle || tSite('title');
 ---
 
 <!doctype html>
@@ -48,10 +54,14 @@ const languagesForSelector: Array<LanguageSelectorItem> =
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content={pageDescription || tSite('description')}
-    />
+    <meta name="description" content={metaDescription} />
+    <link rel="canonical" href={canonicalUrl} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="System Tools Lab" />
+    <meta property="og:title" content={metaTitle} />
+    <meta property="og:description" content={metaDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta name="twitter:card" content="summary" />
 
     <link
       rel="icon"
@@ -141,7 +151,7 @@ const languagesForSelector: Array<LanguageSelectorItem> =
         localStorage.setItem('theme', theme);
       }
     </script>
-    <title>{pageTitle || tSite('title')}</title>
+    <title>{metaTitle}</title>
 
     {/* Font, for example Google Fonts - to adapt according to your choices */}
     <link rel="preconnect" href="https://fonts.googleapis.com" />
