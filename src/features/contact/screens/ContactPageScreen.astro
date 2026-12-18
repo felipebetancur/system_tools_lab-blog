@@ -26,9 +26,9 @@ const { lang, mainHeadingTitle, mainHeadingDescription, Content } = Astro.props;
   />
   
   <!-- Imagen después del título -->
-  <Image src={ProfileImage} alt="Profile Picture" class="w-32 h-32 rounded-full object-cover my-8" />
+  <Image src={ProfileImage} alt={lang === 'en' ? 'Photo of Felipe Betancur' : 'Foto de Felipe Betancur'} class="w-32 h-32 rounded-full object-cover my-8 ring-4 ring-primary/40" />
   
-  <div class="max-w-prose text-gray-700 dark:text-gray-300 px-4">
+  <div class="max-w-prose text-foreground px-4">
     <Prose class="text-base">
       <Content />
     </Prose>

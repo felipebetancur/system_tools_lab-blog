@@ -4,7 +4,7 @@ import SkillCard from '@/components/SkillCard.astro';
 import { buttonVariants } from '@/components/ui/button';
 import type { LanguageCode } from '@/i18n/ui';
 import { getRelativeLocaleUrl } from 'astro:i18n';
-import { Calendar, Dumbbell } from 'lucide-react';
+import { BookOpen, User } from 'lucide-react';
 
 import heroImage from '@/assets/portada_systemtoolslab.png';
 import { Image } from 'astro:assets';
@@ -87,7 +87,7 @@ const blogT = useTranslations(lang, 'blogPage');
       >
         <Image
           src={heroImage}
-          alt={'User profile image'}
+          alt={t('heroImageAlt')}
           width={600}
           height={368}
           densities={[1, 1.5, 2]}
@@ -105,8 +105,10 @@ const blogT = useTranslations(lang, 'blogPage');
         {heroGreeting}
       </h1>
       <p class="text-2xl md:text-3xl font-medium text-muted-foreground mb-2">
+        <span
+          class="mr-3 inline-block h-1 w-10 rounded bg-brand-red align-middle"
+        ></span>
         <span>{heroSubtitlePart1}</span>
-        <span class="text-primary"></span>
       </p>
       <p
         class="text-lg text-muted-foreground mb-8"
@@ -119,14 +121,14 @@ const blogT = useTranslations(lang, 'blogPage');
           href="/blog"
           class={buttonVariants({ variant: 'default', size: 'lg' })}
         >
-          <Dumbbell className="mr-2 size-4" />
+          <BookOpen className="mr-2 size-4" />
           {heroViewWorkButton}
         </a>
         <a
           href={getRelativeLocaleUrl(lang, '/contact')}
           class={buttonVariants({ variant: 'outline', size: 'lg' })}
         >
-          <Calendar className="mr-2 size-4" />
+          <User className="mr-2 size-4" />
           {heroContactButton}
         </a>
       </div>

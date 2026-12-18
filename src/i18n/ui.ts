@@ -46,7 +46,7 @@ export const ui = {
       },
     },
     site: {
-      title: 'SystemToolsLab',
+      title: 'System Tools Lab',
       description:
         'Un blog sobre eBPF, sistemas embebidos y herramientas de código abierto.',
     },
@@ -63,12 +63,12 @@ export const ui = {
       youtube: 'YouTube',
     },
     homePage: {
-      pageTitle: 'Inicio |  SystemToolsLab - Tutoriales y revisión de herramientas y programas open source',
+      pageTitle: 'Inicio |  System Tools Lab - Tutoriales y revisión de herramientas y programas open source',
       pageDescription:
-        "Bienvenido a SystemToolsLab, un espacio bilingüe dedicado a tutoriales y artículos sobre eBPF, sistemas embebidos, herramientas de Linux y software open source. Aprende y domina las tecnologías que impulsan el desarrollo y la optimización del sistema.",
+        "Bienvenido a System Tools Lab, un espacio bilingüe dedicado a tutoriales y artículos sobre eBPF, sistemas embebidos, herramientas de Linux y software open source. Aprende y domina las tecnologías que impulsan el desarrollo y la optimización del sistema.",
       heroGreeting: "Explora herramientas open source",
-      heroSubtitlePart1: 'Código abierto para retos profesionales.',
-      heroIntroduction: "En SystemToolsLab encontrarás artículos y tutoriales sobre tecnologías como eBPF, perf, QEMU, KVM, KiCad, FreeCAD, entre otras potentes herramientas y programas principalmente de código abierto. Contenido disponible en español e inglés para una audiencia global que busca aprender y compartir conocimiento en tecnologías abiertas.",
+      heroSubtitlePart1: 'Aprende construyendo: código abierto para retos profesionales.',
+      heroIntroduction: "En System Tools Lab encontrarás artículos y tutoriales sobre tecnologías como eBPF, perf, QEMU, KVM, KiCad, FreeCAD, entre otras potentes herramientas y programas principalmente de código abierto. Contenido disponible en español e inglés para una audiencia global que busca aprender y compartir conocimiento en tecnologías abiertas.",
       heroViewWorkButton: 'Artículos',
       heroContactButton: 'Sobre el autor',
       heroImageAlt:
@@ -84,7 +84,7 @@ export const ui = {
         "Ingeniero electrónico y músico bajista eléctrico. Explora la experiencia y habilidades que definen mi trabajo y pasión.",
     },
     blogPage: {
-      pageTitle: 'Artículos y Tutoriales | SystemToolsLab',
+      pageTitle: 'Artículos y Tutoriales | System Tools Lab',
       pageDescription:
         "Explora artículos y tutoriales bilingües (español e inglés) sobre eBPF, sistemas embebidos, herramientas libres y programas open source. Aprende desde conceptos básicos hasta temas avanzados para desarrolladores y entusiastas tecnológicos.",
       title: 'Artículos y tutoriales técnicos',
@@ -115,14 +115,15 @@ export const ui = {
       supportText:
         'System Tools Lab es un proyecto independiente y todo el contenido es gratuito. Si te ayudó, puedes apoyarlo con un café o seguir el canal donde publico los videos.',
       supportButton: '☕ Apóyame en Ko-fi',
-      youtubeButton: 'YouTube @SystemToolsLab',
+      youtubeButton: 'YouTube @System Tools Lab',
       editOnGithub: 'Editar en GitHub',
+      byAuthor: 'Por Felipe Betancur',
       },
     toc: {
       title: "Tabla de Contenido",
     },
     contactPage: {
-      pageTitle: '¡Hola! Soy Oscar Felipe Betancur Lopera',
+      pageTitle: '¡Hola! Soy Óscar Felipe Betancur Lopera',
       pageDescription:
         "Ingeniero electrónico. Me gusta explorar nuevas tecnologías y compartir mis conocimientos con la comunidad.",
       title: 'Contáctame',
@@ -151,7 +152,7 @@ export const ui = {
     },
 
     tipsPage: {
-      metaTitle: 'Consejos y ejemplos prácticos | SystemToolsLab',
+      metaTitle: 'Consejos y ejemplos prácticos | System Tools Lab',
       metaDescription:
         'Descubre consejos y ejemplos prácticos de uso de tecnologías abiertas.',
       description:
@@ -216,7 +217,7 @@ export const ui = {
       },
     },
     site: {
-      title: 'SystemToolsLab',
+      title: 'System Tools Lab',
       description:
         'A blog about eBPF, embedded systems, and open source tools.',
     },
@@ -233,12 +234,12 @@ export const ui = {
       youtube: 'YouTube',
     },
     homePage: {
-      pageTitle: 'Home |  SystemToolsLab - Tutorials and Reviews of Open Source Tools and Software',
+      pageTitle: 'Home |  System Tools Lab - Tutorials and Reviews of Open Source Tools and Software',
       pageDescription:
-        'Welcome to SystemToolsLab, a bilingual space dedicated to tutorials and articles on eBPF, embedded systems, Linux tools, and open source software. Learn and master the technologies that drive system development and optimization.',
+        'Welcome to System Tools Lab, a bilingual space dedicated to tutorials and articles on eBPF, embedded systems, Linux tools, and open source software. Learn and master the technologies that drive system development and optimization.',
       heroGreeting: "Explore open source tools",
-      heroSubtitlePart1: 'Open source for professional challenges.',
-      heroIntroduction: "At SystemToolsLab you'll find articles and tutorials on technologies like eBPF, perf, QEMU, KVM, KiCad, FreeCAD, among other powerful tools and software primarily open source. Content available in Spanish and English for a global audience looking to learn and share knowledge on open technologies.",
+      heroSubtitlePart1: 'Learn by building: open source for professional challenges.',
+      heroIntroduction: "At System Tools Lab you'll find articles and tutorials on technologies like eBPF, perf, QEMU, KVM, KiCad, FreeCAD, among other powerful tools and software primarily open source. Content available in Spanish and English for a global audience looking to learn and share knowledge on open technologies.",
       heroViewWorkButton: 'Articles',
       heroContactButton: 'About the Author',
       heroImageAlt:
@@ -254,7 +255,7 @@ export const ui = {
         'Electronic engineer and electric bass musician. Explore the experience and skills that define my work and passion.',
     },
     blogPage: {
-      pageTitle: 'Articles and Tutorials | SystemToolsLab',
+      pageTitle: 'Articles and Tutorials | System Tools Lab',
       pageDescription:
         'Explore bilingual articles and tutorials (Spanish and English) on eBPF, embedded systems, free tools, and open source software. Learn from basic concepts to advanced topics for developers and tech enthusiasts.',
       title: 'Technical Articles and Tutorials',
@@ -284,14 +285,15 @@ export const ui = {
       supportText:
         'System Tools Lab is an independent project and all content is free. If it helped you, you can support it with a coffee or follow the channel where I publish the videos.',
       supportButton: '☕ Support me on Ko-fi',
-      youtubeButton: 'YouTube @SystemToolsLab',
+      youtubeButton: 'YouTube @System Tools Lab',
       editOnGithub: 'Edit on GitHub',
+      byAuthor: 'By Felipe Betancur',
     },
     toc: {
       title: 'Table of Contents',
     },
     contactPage: {
-      pageTitle: 'Hello! I am Oscar Felipe Betancur Lopera',
+      pageTitle: 'Hello! I am Óscar Felipe Betancur Lopera',
       pageDescription:
         "Electronic Engineer. I enjoy exploring new technologies and sharing my knowledge with the community.",
       title: 'Contact Me',
@@ -320,7 +322,7 @@ export const ui = {
     },
 
     tipsPage: {
-      metaTitle: 'Practical Tips and Examples | SystemToolsLab',
+      metaTitle: 'Practical Tips and Examples | System Tools Lab',
       metaDescription:
         'Discover practical tips and examples on using open technologies.',
       title: 'Latest Tips',

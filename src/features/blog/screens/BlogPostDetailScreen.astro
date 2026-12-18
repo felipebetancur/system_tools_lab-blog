@@ -52,6 +52,8 @@ const pageDescription = post.description;
         class="mt-3 flex items-center justify-between text-sm text-muted-foreground"
       >
         <p class="flex items-center gap-1">
+          <span class="font-medium text-foreground">{t('byAuthor')}</span>
+          <span aria-hidden="true">·</span>
           <b>{t('publishedOn')}</b>
           <span>{formatDate(pubDate, lang)}</span>
         </p>
