@@ -176,11 +176,13 @@ const metaTitle = pageTitle || tSite('title');
     </header>
 
     <main
-      class="container mx-auto px-4 py-8 flex-1 max-w-screen-2xl pb-20 md:pb-8"
+      class="container mx-auto px-4 py-8 flex-1 max-w-screen-2xl"
     >
       <slot />
     </main>
-    <div class="hidden md:block">
+    {/* Footer visible también en móvil; el padding inferior deja espacio
+        para la barra de navegación fija (BottomAppBar). */}
+    <div class="pb-24 md:pb-0">
       <Footer />
     </div>
     <BottomAppBar
